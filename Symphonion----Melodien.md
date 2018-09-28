@@ -2,4 +2,6 @@ Zusammenstellung von über 1700 Melodien-Titeln, die von der Firma Symphonion (1
 More than 1700 melody titles of Symphonion metal discs of different sizes (with 2 holes). In most cases, the first cipher of the marking number gives a hint to the size. Mistakes in this enumeration depend on the status of nearly 100 years old discs or papers. 
                                                                                                             dr.r.j.paul@gmx.de     26.9.2018
 
+![Symphonion](https://github.com/DrRainerPaul/SYMPHONION-Melodien/blob/master/Symphonion%201%20Gastst%C3%A4ttenger%C3%A4t%20Lyra%2033%20A%201890.jpg?raw=true)
+
 
